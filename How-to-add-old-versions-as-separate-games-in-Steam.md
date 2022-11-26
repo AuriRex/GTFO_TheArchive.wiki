@@ -22,7 +22,7 @@ Something like `GTFO_Rundown_1` / `GTFO_R1` or similar. This is just so you know
 
 ![image](https://user-images.githubusercontent.com/37329066/204091475-03e010e7-4d4d-4690-9c36-50df98d50124.png)
 
-## 2 - steam_appid.txt
+## 2 - steam_appid.txt **(important ❗)**
 
 By adding a file called `steam_appid.txt`, containing the app id of GTFO `493520`, into the root folder of all the old versions (right next to GTFO.exe) we're gonna be able to tell Steam that the game that's launching is actually GTFO.  
 This allows us to have the game stored in a location that is not `steamapps/common/GTFO/` which also means that an update to the game can't break it.
@@ -71,7 +71,7 @@ After doing all that and adding each of the old versions you'll end up with some
 
 Now it's as easy as clicking on the `Play` button on any of your added versions and it's going to launch that version for you.
 
-## 5 - (Optional) Pimp my GTFO (Shortcut)
+## 5 - (Optional) Pimp my GTFO (shortcut)
 
 You can improve the look of old versions in your library a little by adding custom artwork.  
 By right clicking on the blank space above the `Play`-button you're able to change the background image and logo, as well as its position.
