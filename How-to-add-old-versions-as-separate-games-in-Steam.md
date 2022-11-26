@@ -90,3 +90,5 @@ The same can be done with the Grid images on the recently played games shelve / 
 
 * Starting an old version vanilla / without the mod **is going to reset your game settings** (keybinds, FOV, graphics settings, etc)! You'll have to redo those every time you switch versions.
 * On some versions (notable Rundown 6) you are not going to be able to save your expedition progress resulting in you not being able to play anything other than A1 unless you already have it unlocked (circumventable by either playing with someone who has them unlocked or by using the mod with local progression)
+* Playing on old versions of the game means dealing with bugs that have been fixed in newer ones.
+* Old game versions take up a bunch of extra storage space as well, approximately 10 to 12 GB per version.
