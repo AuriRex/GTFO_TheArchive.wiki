@@ -64,6 +64,29 @@ Now give it an appropriate name; something like `GTFO Rundown 002 - Infection` f
 
 ## 4 - Basic setup done
 
-After doing all that and adding each of the old versions you'll end up with something similar to this:
+After doing all that and adding each of the old versions you'll end up with something similar to this:  
+(I added mine to a category as well to keep it a little more organized)
 
 ![image](https://user-images.githubusercontent.com/37329066/204095736-e4995e5c-32bc-4aeb-abb1-cc687d6b9227.png)
+
+Now it's as easy as clicking on the `Play` button on any of your added versions and it's going to launch that version for you.
+
+## 5 - (Optional) Pimp my GTFO (Shortcut)
+
+You can improve the look of old versions in your library a little by adding custom artwork.  
+By right clicking on the blank space above the `Play`-button you're able to change the background image and logo, as well as its position.
+
+![image](https://user-images.githubusercontent.com/37329066/204096387-caa3ebdb-3296-4d96-aab0-db11f602f781.png)
+
+![image](https://user-images.githubusercontent.com/37329066/204096422-84b691d5-165f-4b92-9205-cf33beacc250.png)
+
+### Grid image
+The same can be done with the Grid images on the recently played games shelve / collections page by right clicking and going to `Manage` > `Set custom artwork`.
+
+![image](https://user-images.githubusercontent.com/37329066/204096500-6718e0d7-2404-4732-a4fa-c0bd739e07f4.png)
+
+
+# ⚠️ Things to keep in mind ⚠️
+
+* Starting an old version vanilla / without the mod **is going to reset your game settings** (keybinds, FOV, graphics settings, etc)! You'll have to redo those every time you switch versions.
+* On some versions (notable Rundown 6) you are not going to be able to save your expedition progress resulting in you not being able to play anything other than A1 unless you already have it unlocked (circumventable by either playing with someone who has them unlocked or by using the mod with local progression)
