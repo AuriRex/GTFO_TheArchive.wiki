@@ -9,7 +9,7 @@ There are a few methods of obtaining the old files:
 
 * [Using the console in the Steam client](#using-the-steam-console-to-download-old-versions)
 * [Using depotdownloader](#using-depotdownloader-to-download-old-versions)
-* [Downloading files hosted by others online (not recommended)](#user-uploaded-game-files-not-recommended)
+* [Downloading files hosted by others online (not recommended)](#downloading-user-uploaded-game-files-not-recommended)
 
 ## Using the Steam console to download old versions
 
@@ -19,7 +19,7 @@ todo
 
 todo
 
-## User uploaded game files (not recommended)
+## Downloading user uploaded game files (not recommended)
 
 This might be the most straightforward and convenient method of obtaining old files **HOWEVER** you are putting yourself at risk of downloading modified files that **MAY** contain malware or a virus.  
 I am not aware of any such version floating around however this is a point worth considering.
