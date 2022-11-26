@@ -30,5 +30,40 @@ This allows us to have the game stored in a location that is not `steamapps/comm
 You can either create the file yourself (match the spelling), open it and type/copy `493520` into the file and save, or download it here: [steam_appid.txt](https://github.com/AuriRex/GTFO_TheArchive/files/10096356/steam_appid.txt)  
 Make sure to copy the file next to all your GTFO.exe files / into every folder from step 1.
 
-![image](https://user-images.githubusercontent.com/37329066/204092103-b3f58652-331b-4e5c-95ac-058200ca5f3e.png)
+![copy_steam_appid.txt](https://user-images.githubusercontent.com/37329066/204093489-387964de-81b2-4f9f-a18c-0b8e851fbaeb.gif)
 
+![gtfo_folders](https://user-images.githubusercontent.com/37329066/204092103-b3f58652-331b-4e5c-95ac-058200ca5f3e.png)
+
+## 3 - Adding them to Steam
+
+This step has to be done **once for every old version you're wishing to add**.  
+Open up steam and go to the Library tab, click the button in the bottom left corner called `ADD A GAME` and click on `Add a Non-Steam Game ...`.
+
+![image](https://user-images.githubusercontent.com/37329066/204093818-6ef67d80-c895-4efc-a623-4f3b44ce982b.png)
+
+A window called `Add a Game` is going to open up, click the `Browse` button and navigate to where you placed your old versions from step 1 in the just now opened explorer window.  
+Open the folder of the version that you want to add and select `GTFO.exe` and press on the `Open` button in the bottom right. 
+
+![image](https://user-images.githubusercontent.com/37329066/204094371-71296bd3-e4f0-48ec-b52d-f954d51483fd.png)
+
+![image](https://user-images.githubusercontent.com/37329066/204094902-103e1628-6d42-4ef0-8da7-2fb47d59f6f7.png)
+
+After that click on the `ADD SELECTED PROGRAMS` button to add it to Steam.
+
+![image](https://user-images.githubusercontent.com/37329066/204095065-f37d7367-0363-4c8b-917a-9ca95ee6564b.png)
+
+The old version is now in your list of games in Steam, however it's just called `GTFO` and that would get confusing if you were to add a bunch more ...
+
+Look for the just now added game in your steam library by searching for `GTFO`, choose the one that looks barebones: No fancy images, activity or community content.  
+**Right click** on it in the list and click on `Properties...`.  
+Now give it an appropriate name; something like `GTFO Rundown 002 - Infection` for Rundown 2 for example
+
+![image](https://user-images.githubusercontent.com/37329066/204095627-2f0f5f68-269c-4bb6-abfa-268badb41771.png)
+
+![image](https://user-images.githubusercontent.com/37329066/204095542-c725a782-cd57-406e-8cdf-4b97d22f3cd7.png)
+
+## 4 - Basic setup done
+
+After doing all that and adding each of the old versions you'll end up with something similar to this:
+
+![image](https://user-images.githubusercontent.com/37329066/204095736-e4995e5c-32bc-4aeb-abb1-cc687d6b9227.png)
