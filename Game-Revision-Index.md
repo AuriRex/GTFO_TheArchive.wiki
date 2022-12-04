@@ -28,4 +28,5 @@ This one's the final patch of Rundown 2 for example:
 | Rundown 5 | `25829` | `2154682358008197814` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:2154682358008197814) |
 | Rundown 6 | `29742` | `153362338452262990` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:153362338452262990) |
 | Rundown 7 | `31994` | `6555445734028097517` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:6555445734028097517) |
-| Alt 1 | `tbd` | `tbd` |
+| Alt 1 | `32283` | `7129508765880233098` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:7129508765880233098) |
+| Alt 2 | `tbd` | `tbd` |
