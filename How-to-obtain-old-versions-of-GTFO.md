@@ -28,7 +28,7 @@ todo
 
 ---
 
-## Using DepotDownloader to download old versions
+# Using DepotDownloader to download old versions
 
 DepotDownloader is a third-party open-source tool that enables users to download files directly from Steams download servers.
 
