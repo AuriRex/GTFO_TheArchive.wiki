@@ -99,6 +99,8 @@ Inside of that `<numbers>` folder is the `GTFO.exe` game executable and a few ot
 I'd recommend moving this `<numbers>` folder somewhere easy to maintain (For example: Into the `steamapps/common/` folder next to up-to-date GTFO or on a folder directly on the root of one of your drives `C:/GTFO_OldVersions/` or similar).  
 Remember to also rename the folder to something more descriptive like `GTFO_R1` or `GTFO_Rundown_1` for example.
 
+![image](https://user-images.githubusercontent.com/37329066/204091475-03e010e7-4d4d-4690-9c36-50df98d50124.png)
+
 Continue to [next steps](#what-next---adding-the-games-to-steam-for-ease-of-use)
 
 ---
