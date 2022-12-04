@@ -34,7 +34,6 @@ DepotDownloader is a third-party open-source tool that enables users to download
 
 ⚠️ **A Steam account that owns GTFO is required!** ⚠️
 
-## First time setup (do once)
 ### What you need
 * [.Net 6 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  
 Pick the `Windows Installer x64` from the `.Net Runtime` section
