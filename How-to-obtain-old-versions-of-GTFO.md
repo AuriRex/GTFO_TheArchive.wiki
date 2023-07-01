@@ -38,7 +38,7 @@ DepotDownloader is a third-party open-source tool that enables users to download
 * [.Net 6 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  
 Pick the `Windows Installer x64` from the `.Net Runtime` section
 * [DepotDownloader GitHub](https://github.com/SteamRE/DepotDownloader/releases/latest/)  
-(Download the `DepotDownloader-windows-x64.zip` from the `Assets` section)
+(Download the `depotdownloader-x.y.z.zip` from the `Assets` section)
 
 ### 1. .Net 6 Runtime
 First make sure the .Net 6 Runtime is installed on your system.  
