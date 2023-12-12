@@ -33,4 +33,5 @@ This one's the final patch of Rundown 2 for example:
 | Alt 3 | `32577` | `2782319708098172816` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:2782319708098172816) |
 | Alt 4 | `32823` | `7620950479533811456` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:7620950479533811456) |
 | Alt 5 | `33054` | `6637806413583438609` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:6637806413583438609) |
-| Alt 6 | `tbd` | `tbd` | `link` |
+| Alt 6 | `34156` | `7994889696914083472` | [Link](https://steamdb.info/depot/493521/history/?changeid=M:7994889696914083472) |
+| Rundown 8 | `tbd` | `tbd` | `link` |
