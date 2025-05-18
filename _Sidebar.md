@@ -5,3 +5,4 @@
 ---
 ## Other things
 * [**Development Pastebins**](https://github.com/AuriRex/GTFO_TheArchive/wiki/Pastebins)
+* [**Early Game Footage / Interviews**](https://github.com/AuriRex/GTFO_TheArchive/wiki/Dev-%5C--Alpha-Footage)
