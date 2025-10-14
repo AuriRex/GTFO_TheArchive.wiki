@@ -42,8 +42,8 @@ This one's the final patch of Rundown 2 for example:
 
 |  Rundown  | Revision |       Manifest        | Uploaded                         | Info                                  |
 |:---------:|:--------:|:---------------------:|:---------------------------------|:--------------------------------------|
-| Empty |  `todo`  | 355102659443945272023 | March 2019 – 12:33:41 UTC        | Empty steam depot / depot initialized |
-| Alpha |  `todo`  |  3202443364537770812  | 20 May 2019 – 13:18:54 UTC       | `nvidia` (No longer downloadable!)    |
+| Empty |  `N/A`  | 355102659443945272023 | March 2019 – 12:33:41 UTC        | Empty steam depot / depot initialized |
+| Alpha |  `16361`  |  3202443364537770812  | 20 May 2019 – 13:18:54 UTC       | `nvidia` (No longer downloadable!)    |
 | Rundown 1 |  `todo`  |  1655152542292409733  | 6 December 2019 – 11:32:54 UTC   | `/`                                   |
 | Rundown 1 |  `todo`  |  7622957161490852661  | 9 December 2019 – 19:41:11 UTC   | `/`                                   |
 | Rundown 1 |  `todo`  |  2454867550262846762  | 12 December 2019 – 08:32:35 UTC  | `/`                                   |
