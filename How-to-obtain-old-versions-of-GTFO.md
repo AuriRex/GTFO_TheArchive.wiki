@@ -9,7 +9,6 @@ There are a few methods of obtaining the old files:
 
 * [Using the console in the Steam client](#using-the-steam-console-to-download-old-versions)
 * [Using DepotDownloader](#using-depotdownloader-to-download-old-versions)
-* [Downloading files hosted by others online (not recommended)](#downloading-user-uploaded-game-files-not-recommended)
 
 # Things to keep in mind
 
@@ -35,31 +34,20 @@ DepotDownloader is a third-party open-source tool that enables users to download
 ⚠️ **A Steam account that owns GTFO is required!** ⚠️
 
 ### What you need
-* [.Net 6 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  
-Pick the `Windows Installer x64` from the `.Net Runtime` section
 * [DepotDownloader GitHub](https://github.com/SteamRE/DepotDownloader/releases/latest/)  
-(Download the `depotdownloader-x.y.z.zip` from the `Assets` section)
+(Download the `DepotDownloader-windows-x64.zip` from the `Assets` section)
 
-### 1. .Net 6 Runtime
-First make sure the .Net 6 Runtime is installed on your system.  
-Download the Windows installer from the `.Net Runtime 6.x.x` section and run it.
-
-![image](https://user-images.githubusercontent.com/37329066/205494562-7e85fb6f-ed9a-45e2-be14-b6452bb627c4.png)
-
-Go through the setup wizard and install the `.Net 6 Runtime`.  
-Once the installer is finished or if it says that it's already installed go to the next step.
-
-### 2. DepotDownloader
+### 1. DepotDownloader
 
 Download DepotDownloader and extract the contents of the zip archive into a folder of your choosing.  
-This folder should now have a bunch of files inside of it including `DepotDownloader.dll` and `DepotDownloader.exe` (or just `DepotDownloader` if known file extensions are hidden.)
+This folder should now have a file called `DepotDownloader.exe` in it. (or just `DepotDownloader` if known file extensions are hidden.)
 
 Next, with the folder open, hold down the `Shift`-key and `Right-Click` anywhere on the empty space inside of the explorer window.  
 Select the option `Open PowerShell window here` in the dropdown menu.
 
 ![image](https://user-images.githubusercontent.com/37329066/205494241-a3df4675-e51e-4fb0-b708-e1a34b628ad0.png)
 
-A blue PowerShell window is going to open up, this is where you're going to interact with DepotDownloader.
+A terminal / PowerShell window is going to open up, this is where you're going to interact with DepotDownloader.
 
 Using the command `./DepotDownloader.exe -app 493520 -depot 493521 -manifest <manifest> -username <username>` you're able to download old versions of the game.  
 ⚠️ The parameter `<manifest>` has to be replaced with a numeric value representing the version you want to download.  
@@ -99,17 +87,6 @@ I'd recommend moving this `<numbers>` folder somewhere easy to maintain (For exa
 Remember to also rename the folder to something more descriptive like `GTFO_R1` or `GTFO_Rundown_1` for example.
 
 ![image](https://user-images.githubusercontent.com/37329066/204091475-03e010e7-4d4d-4690-9c36-50df98d50124.png)
-
-Continue to [next steps](#what-next---adding-the-games-to-steam-for-ease-of-use)
-
----
-
-# Downloading user uploaded game files (not recommended)
-
-This might be the most straightforward and convenient method of obtaining old files **HOWEVER** you are putting yourself at risk of downloading modified files that **MAY** contain malware or a virus.  
-I am not aware of any such malicious version floating around however this is a point worth considering.
-
-I also can't provide links as this is at best a legal gray area and at worst piracy, so you're on your own.
 
 # What next? - Adding the games to Steam for ease of use
 
