@@ -124,4 +124,5 @@ This one's the final patch of Rundown 2 for example:
 |   R 8   |  `todo`  |  6620805775777968518  | 14 February 2024 – 12:01:27 UTC  | `/`                                   |
 |   R 8   |  `todo`  |  3126483920111174651  | 7 March 2024 – 11:57:13 UTC      | `/`                                   |
 |   R 8   | `34855`  |  1184755768333898245  | 4 June 2024 – 07:59:08 UTC       | `/`                                   |
+|   R 8   | `34873`  |  7943061015867549832  | 17 October 2025 – 06:03:27 UTC   | Fix for [CVE-2025-59489](<https://www.cve.org/CVERecord?id=CVE-2025-59489>) |
 
